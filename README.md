@@ -2,7 +2,7 @@
 
 ## About Me
 
-I am Karishma Karnwal, a Senior .NET Engineer with over 12 years of professional experience in software development, enterprise applications, database management and cloud-based solutions, including extensive experience in the Banking and FinTech domain.
+I am Karishma Karnwal Mishra, a Senior .NET Engineer with over 12 years of professional experience in software development, enterprise applications, database management and cloud-based solutions, including extensive experience in the Banking and FinTech domain.
 
 My technical background includes C#, .NET, ASP.NET Core, SQL Server, REST APIs and Microsoft Azure.
 
