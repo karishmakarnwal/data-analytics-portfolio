@@ -126,7 +126,7 @@ I am currently expanding my knowledge and practical expertise in the following a
 
 ## Contact
 
-**Karishma Karnwal**
+**Karishma Karnwal Mishra**
 
 [GitHub Profile](https://github.com/karishmakarnwal)
 
